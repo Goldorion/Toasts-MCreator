@@ -23,10 +23,10 @@ package ${package}.client.toasts;
 public class ${name}Toast implements Toast {
 	private Toast.Visibility wantedVisibility = Toast.Visibility.HIDE;
 	private static final Identifier BACKGROUND_SPRITE = <#if !data.background?has_content>Identifier.withDefaultNamespace("toast/recipe")
-															  <#else>Identifier.parse("${modid}:textures/screens/${data.background}")
-															  </#if>;
+															 <#else>Identifier.parse("${modid}:textures/screens/${data.background}")
+															 </#if>;
 	<#if data.icon != "None">
-	private static final Identifier ICON_SPRITE = Identifier.parse("toast:textures/screens/icon.png");
+	private static final Identifier ICON_SPRITE = Identifier.parse("${modid}:textures/screens/${data.icon}.png");
 	</#if>
 	
 	private static final Component TITLE_TEXT = Component.translatable("toasts.${modid}.${registryname}.title");

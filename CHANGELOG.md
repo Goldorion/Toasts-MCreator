@@ -4,6 +4,7 @@
 - Updated to MCreator 2026.2
 - Added support for NeoForge and Fabric 26.1.2
 - Removed support for NeoForge and Fabric 1.21.8
+- [Bugfix #3] Toasts always showed undefined icon texture
 
 ## 1.3.1
 - Updated to MCreator 2026.1 (2026.1.13616)
