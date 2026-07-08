@@ -1,1 +1,1 @@
-Minecraft.getInstance().getToastManager().addToast(new ${field$toast?replace("CUSTOM:", "")}Toast(${input$time}, ResourceLocation.parse(${input$icon})));
+Minecraft.getInstance().getToastManager().addToast(new ${field$toast?replace("CUSTOM:", "")}Toast(${input$time}, Identifier.parse(${input$icon})));
