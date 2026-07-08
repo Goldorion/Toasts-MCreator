@@ -2,7 +2,6 @@ import groovy.json.JsonSlurper
 
 plugins {
     id "java"
-    id 'org.openjfx.javafxplugin' version '0.1.0'
 }
 
 repositories {
@@ -11,10 +10,10 @@ repositories {
     flatDir { dirs mcreator_path + '/lib' }
 }
 
-group = 'net.nerdypuzzle.packets'
-version = "1.1"//new JsonSlurper().parse(file('src/main/resources/plugin.json'))['info']['version']
+group = ''
+version = new JsonSlurper().parse(file('src/main/resources/plugin.json'))['info']['version']
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 dependencies {
     implementation project(':MCreator')
@@ -41,7 +40,7 @@ tasks.register('runMCreatorWithPlugin', JavaExec) {
 
     classpath = project(':MCreator').sourceSets.main.runtimeClasspath
 
-    main = 'net.mcreator.Launcher'
+    mainClass.set('net.mcreator.Launcher')
 
     workingDir = mcreator_path
 }
