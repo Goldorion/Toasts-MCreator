@@ -22,7 +22,7 @@ package ${package}.client.toasts;
 
 public class ${name}Toast implements Toast {
 	private Toast.Visibility wantedVisibility = Toast.Visibility.HIDE;
-	private static final Identifier BACKGROUND_SPRITE = <#if !data.background?has_content>ResourceLocation.withDefaultNamespace("toast/recipe")
+	private static final Identifier BACKGROUND_SPRITE = <#if !data.background?has_content>Identifier.withDefaultNamespace("toast/recipe")
 															 <#else>Identifier.parse("${modid}:textures/screens/${data.background}")
 															 </#if>;
 	<#if data.icon != "None">
