@@ -2,8 +2,8 @@
 An unofficial plugin for [MCreator](https://mcreator.net/) allowing you to create custom toasts.
 
 ## Important Information
-* This plugin supports NeoForge 1.21.1, 26.1.2 and Fabric 26.1.2
-* You need to use MCreator 2026.2
+* This plugin supports NeoForge 1.21.1, 26.3 and Fabric 26.3
+* You need to use MCreator 2026.3
 
 ## Downloads/Install Instructions
 Downloads can be found on the [Release page of this repo](https://github.com/Goldorion/Toasts/releases).

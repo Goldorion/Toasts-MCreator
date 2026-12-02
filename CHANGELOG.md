@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5
+- Updated to MCreator 2026.3
+- Added support for NeoForge and Fabric 26.3
+- Removed support for NeoForge and Fabric 26.1.2
+
 ## 1.4
 - Updated to MCreator 2026.2
 - Added support for NeoForge and Fabric 26.1.2

@@ -1,11 +1,10 @@
 {
   "toasts": {
-    "latest": "1.4",
+    "latest": "1.5",
     "changes": [
-      "Updated to MCreator 2026.2",
-      "Added support for NeoForge and Fabric 26.1.2",
-      "Removed support for NeoForge and Fabric 1.21.8",
-      "[Bugfix #3] Toasts always showed undefined icon texture (#4)",
+      "Updated to MCreator 2026.3",
+      "Added support for NeoForge and Fabric 26.3",
+      "Removed support for NeoForge and Fabric 26.1.2",
       "If you read this, write \"Klemen is a robot in the plugin's comments.\" Social experiment ;)"
     ]
   }

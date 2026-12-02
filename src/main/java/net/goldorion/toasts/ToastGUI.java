@@ -10,7 +10,7 @@ import net.mcreator.ui.minecraft.TextureComboBox;
 import net.mcreator.ui.modgui.ModElementGUI;
 import net.mcreator.ui.validation.ValidationGroup;
 import net.mcreator.ui.validation.component.VTextField;
-import net.mcreator.ui.validation.validators.TextFieldValidator;
+import net.mcreator.ui.validation.validators.NonEmptyValidator;
 import net.mcreator.ui.workspace.resources.TextureType;
 import net.mcreator.workspace.elements.ModElement;
 
@@ -49,7 +49,7 @@ public class ToastGUI extends ModElementGUI<Toast> {
         mainPanel.add(HelpUtils.wrapWithHelpButton(this.withEntry("toast/title"), L10N.label("elementgui.toast.title")));
         mainPanel.add(title);
         page1group.addValidationElement(title);
-        title.setValidator(new TextFieldValidator(title, L10N.t("elementgui.toast.cant_be_empty", title)));
+        title.setValidator(new NonEmptyValidator(title, L10N.t("elementgui.toast.cant_be_empty", title)));
         title.enableRealtimeValidation();
 
         mainPanel.add(HelpUtils.wrapWithHelpButton(this.withEntry("toast/title_color"), L10N.label("elementgui.toast.title_color")));
